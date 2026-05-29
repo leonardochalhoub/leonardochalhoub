@@ -156,3 +156,5 @@ class LeonardoChalhoub:
 <sub><em>Open. Auditable. Reproducible. FinOps-disciplined.</em></sub>
 
 </div>
+
+<!-- profile README -->
