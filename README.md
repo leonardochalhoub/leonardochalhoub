@@ -46,7 +46,7 @@ class LeonardoChalhoub:
 - 🏦 Previously led an **8-engineer team** automating financial reporting at **Bradesco** on a Medallion architecture over multi-billion-row tables.
 - 🎓 **MSc in Finance** (UFRGS) — published in *Brazilian Review of Finance* · **30+ industry certifications**.
 - 🌎 Career spanning **Itaipu Binacional**, a finance professorship, the Ciudad del Este tri-border trade hub, and Big-Data teams at **Unilever, AB-InBev, GSK, and CPFL**.
-- 🛠️ I ship **production-grade open-source platforms** — civic-data lakehouses, financial dashboards, and AI-native SaaS — with strict FinOps discipline (one of them runs on a **lifetime cost of US$70**).
+- 🛠️ I ship **production-grade platforms** — open civic-data lakehouses, financial dashboards, and AI-native SaaS — with strict FinOps discipline (the civic-data lakehouse publishes its own cost dashboard).
 
 ---
 
@@ -96,13 +96,13 @@ class LeonardoChalhoub:
 
 ## 🚀 Featured Projects
 
-> Open-source, free, and auditable — civic data, applied finance, and AI-native SaaS.
+> Public repositories and live apps — civic data, applied finance, and AI-native SaaS.
 
 ### 📊 Data & Lakehouse Engineering
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[Mirante dos Dados](https://leonardochalhoub.github.io/mirante-dos-dados-br/)** | Production-grade open lakehouse for Brazilian public microdata (CGU, DATASUS, IBGE, BCB, MTE). Medallion over Delta Lake → versioned JSON → React platform + **peer-reviewed LaTeX Working Papers** compiled in CI. **7 papers · 13 tests · lifetime cost US$70.** | `Spark` `Delta Lake` `Asset Bundles` `React` `LaTeX` `Actions` |
+| **[Mirante dos Dados](https://leonardochalhoub.github.io/mirante-dos-dados-br/)** | Production-grade open lakehouse for Brazilian public microdata (CGU, DATASUS, IBGE, BCB, MTE). Medallion over Delta Lake → versioned JSON → React platform + **LaTeX Working Papers** reviewed by a council of AI agents compiled in CI. **7 papers · 13 tests · public FinOps dashboard.** | `Spark` `Delta Lake` `Asset Bundles` `React` `LaTeX` `Actions` |
 | **[Applied Finance](https://leonardochalhoub.github.io/applied_finance/)** | Open lakehouse + dashboard for the **B3 stock market** — ~400 tickers × ~26 years via a Python port of `yfR`, Bronze→Silver→Gold on Delta. Per-ticker KPIs, sector & correlation maps, IBOV overview. Phase 2: CVM fundamentals + in-browser Markowitz. No DB, no server, no login. | `Databricks` `Delta Lake` `Next.js 16` `Python 3.11+` |
 
 ### 🤖 AI-Native & Full-Stack SaaS
@@ -110,7 +110,7 @@ class LeonardoChalhoub:
 | Project | What it is | Stack |
 |---|---|---|
 | **[Foco Contábil](https://foco-contabil.vercel.app/)** | Multi-tenant SaaS taking a Brazilian accounting firm from **CNPJ registration → signed DRE**. Per-workspace Postgres **RLS** on every table, dimensional accounting reports (Balancete / Balanço / DRE), Asaas Pix+Boleto, NFS-e queue, A1 cert vault, immutable audit log, RBAC. | `Next.js 16` `Supabase` `RLS` `Vercel` |
-| **[Caixa Forte](https://caixa-forte-app.vercel.app/)** | Open-source personal finance for Brazilians — add transactions by tap, type, or **voice note** (Whisper transcription + Llama 3.3 structured extraction). Budgets, recurring, charts, CSV import. Council-reviewed 9.2/10. R$ 0 forever. | `Next.js 16` `Supabase` `Groq` `Whisper` |
+| **[Caixa Forte](https://caixa-forte-app.vercel.app/)** | Personal finance for Brazilians — add transactions by tap, type, or **voice note** (Whisper transcription + Llama 3.3 structured extraction). Budgets, recurring, charts, CSV import. Council-reviewed 9.2/10. R$ 0 forever. | `Next.js 16` `Supabase` `Groq` `Whisper` |
 | **[Amazing School](https://amazing-school-app.vercel.app)** | "The teacher is the star. The AI is the stage crew." A teacher-first OS for autonomous English teachers — lesson planning, homework review, **Whisper pronunciation tracking**, billing, class management. AI drafts; the human owns the student. | `Next.js 16` `Supabase` `Groq` `Whisper` |
 | **[PetZap](https://pet-zap.vercel.app)** | Full-stack SaaS for pet health, spending & vaccine schedules — added by tap, text, or **voice via Telegram bot** (Gemini multi-modal parsing). Reminders, dashboards, history. CI green, i18n, RLS. | `Next.js 16` `Supabase` `Gemini` `Telegram` |
 | **[Clube da Matemática](https://leonardochalhoub.github.io/Clube-da-Matematica/)** | Accessibility-first open high-school math curriculum — 120 lessons, ~4,770 **sourced** exercises (book·page·license — nothing hallucinated), 1,800 exam questions, **11 UI languages**, Web Speech "Listen" on every lesson. | `Next.js 16` `MDX` `KaTeX` `GitHub Pages` |
