@@ -3,7 +3,7 @@
 <!-- ============================ HEADER ============================ -->
 
 <a href="https://github.com/leonardochalhoub">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&height=60&lines=Leonardo+Chalhoub;Forward+Deployed+Engineer;Databricks+%E2%80%A2+Azure+%E2%80%A2+PySpark+%E2%80%A2+Agentic+AI;Lakehouse+%E2%80%A2+Medallion+%E2%80%A2+Delta+Lake;Finance+%E2%86%92+Data+Science+%E2%86%92+Production+Data+Engineering" alt="Leonardo Chalhoub — Forward Deployed Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&height=60&lines=Leonardo+Chalhoub;Forward+Deployed+Engineer;Databricks+%E2%80%A2+Azure+%E2%80%A2+PySpark+%E2%80%A2+Agentic+AI;RAG+%E2%80%A2+Context+Engineering;Lakehouse+%E2%80%A2+Medallion+%E2%80%A2+Delta+Lake;Finance+%E2%86%92+Data+Science+%E2%86%92+Data+%26+AI" alt="Leonardo Chalhoub — Forward Deployed Engineer" />
 </a>
 
 <p>
@@ -36,13 +36,13 @@ class LeonardoChalhoub:
     based_in    = "Brazil  ·  remote-first"
     experience  = "15+ years  ·  Finance → Data Science → Production Data Engineering"
     leads       = "end-to-end agentic AI solutions, with 2 data engineers"
-    builds_with = ["Databricks", "Genie", "PySpark", "Delta Lake", "Unity Catalog", "Azure"]
+    builds_with = ["Databricks", "Genie", "RAG", "Context Engineering", "PySpark", "Delta Lake", "Unity Catalog", "Azure"]
     speaks      = ["Português (native)", "English (TOEFL 96/120)", "Español (11 yrs)"]
     also        = "author of *Papéis* (2026) · peer-reviewed finance researcher"
     philosophy  = "Open. Auditable. Reproducible. FinOps-disciplined."
 ```
 
-- 🤖 Building **agentic AI apps** on Databricks (Genie): a Supervisor agent, specialized workers, **LLM-as-a-Judge** evaluation and **Human-in-the-Loop** review.
+- 🤖 Building **agentic AI apps** on Databricks (Genie): a Supervisor agent, specialized workers, **context engineering**, **RAG**, **LLM-as-a-Judge** evaluation and **Human-in-the-Loop** review.
 - 🏦 Previously led an **8-engineer team** automating financial reporting at **Bradesco** on a Medallion architecture over multi-billion-row tables.
 - 🎓 **MSc in Finance** (UFRGS) — published in *Brazilian Review of Finance* · **30+ industry certifications**.
 - 🌎 Career spanning **Itaipu Binacional**, a finance professorship, the Ciudad del Este tri-border trade hub, and Big-Data teams at **Unilever, AB-InBev, GSK, and CPFL**.
