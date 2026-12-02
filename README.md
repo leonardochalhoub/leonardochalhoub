@@ -3,11 +3,11 @@
 <!-- ============================ HEADER ============================ -->
 
 <a href="https://github.com/leonardochalhoub">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&height=60&lines=Leonardo+Chalhoub;AI+Data+Engineering+Tech+Lead;Databricks+%E2%80%A2+Azure+%E2%80%A2+PySpark+%E2%80%A2+GenAI;Lakehouse+%E2%80%A2+Medallion+%E2%80%A2+Delta+Lake;Finance+%E2%86%92+Data+Science+%E2%86%92+Production+Data+Engineering" alt="Leonardo Chalhoub — AI Data Engineering Tech Lead" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&height=60&lines=Leonardo+Chalhoub;Forward+Deployed+Engineer;Databricks+%E2%80%A2+Azure+%E2%80%A2+PySpark+%E2%80%A2+Agentic+AI;Lakehouse+%E2%80%A2+Medallion+%E2%80%A2+Delta+Lake;Finance+%E2%86%92+Data+Science+%E2%86%92+Production+Data+Engineering" alt="Leonardo Chalhoub — Forward Deployed Engineer" />
 </a>
 
 <p>
-  <em>I turn manual financial reporting into automated, governed, multi-billion-row lakehouse pipelines —<br/>and ship open-source data platforms on the side.</em>
+  <em>I build end-to-end agentic AI solutions on Databricks with business stakeholders —<br/>and ship open-source data platforms on the side.</em>
 </p>
 
 <!-- ============================ SOCIAL ============================ -->
@@ -31,18 +31,19 @@
 
 ```python
 class LeonardoChalhoub:
-    role        = "AI Data Engineering Tech Lead"
-    company     = "NTT DATA  →  Bradesco (mission-critical financial reporting)"
+    role        = "Forward Deployed Engineer Principal"
+    company     = "Avanade"
     based_in    = "Brazil  ·  remote-first"
     experience  = "15+ years  ·  Finance → Data Science → Production Data Engineering"
-    leads       = "an 8-engineer team in a regulated banking environment"
-    builds_with = ["Databricks", "PySpark", "Delta Lake", "Unity Catalog", "Azure"]
+    leads       = "end-to-end agentic AI solutions, with 2 data engineers"
+    builds_with = ["Databricks", "Genie", "PySpark", "Delta Lake", "Unity Catalog", "Azure"]
     speaks      = ["Português (native)", "English (TOEFL 96/120)", "Español (11 yrs)"]
     also        = "author of *Papéis* (2026) · peer-reviewed finance researcher"
     philosophy  = "Open. Auditable. Reproducible. FinOps-disciplined."
 ```
 
-- 🏦 Leading the transition from **manual financial reporting → fully automated batch algorithms** in Databricks, on a **Medallion** architecture (Bronze → Silver → Gold) with **SCD Type 1 & 2** and date-based incremental loading over multi-billion-row tables.
+- 🤖 Building **agentic AI apps** on Databricks (Genie): a Supervisor agent, specialized workers, **LLM-as-a-Judge** evaluation and **Human-in-the-Loop** review.
+- 🏦 Previously led an **8-engineer team** automating financial reporting at **Bradesco** on a Medallion architecture over multi-billion-row tables.
 - 🎓 **MSc in Finance** (UFRGS) — published in *Brazilian Review of Finance* · **30+ industry certifications**.
 - 🌎 Career spanning **Itaipu Binacional**, a finance professorship, the Ciudad del Este tri-border trade hub, and Big-Data teams at **Unilever, AB-InBev, GSK, and CPFL**.
 - 🛠️ I ship **production-grade open-source platforms** — civic-data lakehouses, financial dashboards, and AI-native SaaS — with strict FinOps discipline (one of them runs on a **lifetime cost of US$70**).
