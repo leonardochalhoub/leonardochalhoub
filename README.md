@@ -3,7 +3,7 @@
 <!-- ============================ HEADER ============================ -->
 
 <a href="https://github.com/leonardochalhoub">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&height=60&lines=Leonardo+Chalhoub;Forward+Deployed+Engineer;Databricks+%E2%80%A2+Azure+%E2%80%A2+PySpark+%E2%80%A2+Agentic+AI;RAG+%E2%80%A2+Context+Engineering;Lakehouse+%E2%80%A2+Medallion+%E2%80%A2+Delta+Lake;Finance+%E2%86%92+Data+Science+%26+Eng." alt="Leonardo Chalhoub — Forward Deployed Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&height=60&lines=Leonardo+Chalhoub;Forward+Deployed+Engineer;Databricks+%E2%80%A2+Azure+%E2%80%A2+PySpark+%E2%80%A2+Agentic+AI;RAG+%E2%80%A2+Context+Engineering;Lakehouse+%E2%80%A2+Medallion+%E2%80%A2+Delta+Lake;Finance+%E2%86%92+DS+%26+Data+Eng.+%E2%86%92+Agentic+AI" alt="Leonardo Chalhoub — Forward Deployed Engineer" />
 </a>
 
 <p>
